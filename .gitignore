@@ -1,0 +1,13 @@
+# Virtual Environments
+myenv/
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS Files
+.DS_Store
